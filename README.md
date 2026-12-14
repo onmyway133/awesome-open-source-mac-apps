@@ -48,13 +48,13 @@ Get more done: launchers, timers, focus and everyday helpers.
 |-----|------:|-------------|
 | [Wox](https://github.com/Wox-launcher/Wox) · [website](https://woxlauncher.com/) | ⭐ 28k | Cross-platform app launcher |
 | [Focalboard](https://github.com/mattermost-community/focalboard) · [website](https://www.focalboard.com) | ⭐ 27k | Open source project management |
-| [Super Productivity](https://github.com/super-productivity/super-productivity) · [website](http://super-productivity.com?ref=github) | ⭐ 24k | Todo list and time tracker |
+| [Super Productivity](https://github.com/super-productivity/super-productivity) · [website](http://super-productivity.com?ref=github) | ⭐ 25k | Todo list and time tracker |
 | [ActivityWatch](https://github.com/ActivityWatch/activitywatch) · [website](https://activitywatch.net/) | ⭐ 20k | Automated time tracker |
 | [Zotero](https://github.com/zotero/zotero) · [website](https://www.zotero.org) | ⭐ 16k | Collect, organize, annotate and cite research sources |
 | [Espanso](https://github.com/espanso/espanso) · [website](https://espanso.org/) | ⭐ 15k | Cross-platform Text Expander written in Rust |
 | [Tinycast](https://github.com/abue-ammar/tinycast) · [website](https://tinycast.dev) | ⭐ 10k | Fast, lightweight launcher for macOS |
 | [Pock](https://github.com/pock/pock) · [website](https://pock.app) | ⭐ 10k | Display macOS Dock in Touch Bar |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) · [website](https://wealthfolio.app) | ⭐ 9.9k | Private, local-first tracker for investments, net worth and spending |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) · [website](https://wealthfolio.app) | ⭐ 10k | Private, local-first tracker for investments, net worth and spending |
 | [Cerebro](https://github.com/cerebroapp/cerebro) · [website](https://www.cerebroapp.com/) | ⭐ 8.6k | Extensible launcher |
 | [Dayflow](https://github.com/JerryZLiu/Dayflow) · [website](https://www.dayflow.so/) | ⭐ 7.6k | Automatic, private work journal that turns your screen time into a timeline |
 | [Stretchly](https://github.com/hovancik/stretchly) · [website](https://hovancik.net/stretchly) | ⭐ 6.7k | Reminds you to take breaks |
@@ -69,7 +69,7 @@ Get more done: launchers, timers, focus and everyday helpers.
 | [LaunchNext](https://github.com/RoversX/LaunchNext) · [website](https://closex.org/launchnext/) | ⭐ 3.3k | Brings back a customizable Launchpad on macOS 26 and later |
 | [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) · [website](https://supercmd.sh) | ⭐ 3.2k | Launcher with commands, extensions and AI |
 | [Actions](https://github.com/sindresorhus/Actions) · [website](https://sindresorhus.com/actions) | ⭐ 3.1k | Additional actions for the Shortcuts app |
-| [Quicksilver](https://github.com/quicksilver/Quicksilver) · [website](https://qsapp.com/index.php) | ⭐ 2.9k | Accessing applications, documents, contacts, music and much, much more |
+| [Quicksilver](https://github.com/quicksilver/Quicksilver) · [website](https://qsapp.com/index.php) | ⭐ 3k | Accessing applications, documents, contacts, music and much, much more |
 | [Timer](https://github.com/michaelvillar/timer-app) | ⭐ 2.7k | Simple, beautiful timer |
 | [Rem](https://github.com/jasonjmcghee/rem) · [website](https://jasonjmcghee.github.io/rem-homepage/) | ⭐ 2.5k | Remember everything you see on your Mac |
 | [Leader Key](https://github.com/mikker/LeaderKey) · [website](https://mikkelmalmberg.com/apps) | ⭐ 2.3k | Launch apps and actions with memorable key sequences |
@@ -99,7 +99,7 @@ Small utilities that live in the menu bar or notch.
 | [Dozer](https://github.com/Mortennn/Dozer) | ⭐ 8.7k | Hide menu bar icons |
 | [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) · [website](https://onlyswitch.click/) | ⭐ 6.1k | Quick toggles in your menu bar |
 | [AnyBar](https://github.com/tonsky/AnyBar) | ⭐ 6k | OS X menubar status indicator |
-| [Atoll](https://github.com/Ebullioscopic/Atoll) · [website](https://getatoll.app) | ⭐ 5.4k | Dynamic Island for the MacBook notch |
+| [Atoll](https://github.com/Ebullioscopic/Atoll) · [website](https://getatoll.app) | ⭐ 5.5k | Dynamic Island for the MacBook notch |
 | [MeetingBar](https://github.com/leits/MeetingBar) · [website](https://meetingbar.app/) | ⭐ 5.4k | Show calendar meetings in menu bar |
 | [SwiftBar](https://github.com/swiftbar/SwiftBar) · [website](https://swiftbar.app/) | ⭐ 4.9k | Powerful menu bar customization |
 | [Itsycal](https://github.com/sfsam/Itsycal) · [website](https://www.mowglii.com/itsycal/) | ⭐ 4.1k | Tiny calendar for your menu bar |
@@ -119,7 +119,7 @@ Tile, move and switch windows.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [Rectangle](https://github.com/rxhanson/Rectangle) · [website](https://rectangleapp.com/) | ⭐ 30k | Move and resize windows with shortcuts |
+| [Rectangle](https://github.com/rxhanson/Rectangle) · [website](https://rectangleapp.com/) | ⭐ 31k | Move and resize windows with shortcuts |
 | [yabai](https://github.com/asmvik/yabai) | ⭐ 30k | Tiling window manager for macOS |
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) · [website](https://nikitabobko.github.io/AeroSpace/guide) | ⭐ 24k | i3-like tiling window manager |
 | [AltTab](https://github.com/lwouis/alt-tab-macos) · [website](https://alt-tab-macos.netlify.app/) | ⭐ 17k | Windows-style alt-tab for macOS |
@@ -129,7 +129,7 @@ Tile, move and switch windows.
 | [DockDoor](https://github.com/ejbills/DockDoor) · [website](https://dockdoor.net) | ⭐ 6.7k | Window preview for Dock items |
 | [Phoenix](https://github.com/kasper/phoenix) · [website](https://kasper.github.io/phoenix/) | ⭐ 4.5k | Window and app manager scriptable with JavaScript |
 | [JankyBorders](https://github.com/FelixKratz/JankyBorders) | ⭐ 3.9k | Highlight active window with borders |
-| [OmniWM](https://github.com/OmniNull/OmniWM) · [website](https://omniwm.app) | ⭐ 3.8k | Tiling window manager with scrolling and BSP layouts |
+| [OmniWM](https://github.com/OmniNull/OmniWM) · [website](https://omniwm.app) | ⭐ 3.9k | Tiling window manager with scrolling and BSP layouts |
 | [FlashSpace](https://github.com/wojciech-kulik/FlashSpace) | ⭐ 3.6k | Fast virtual workspace manager |
 | [Topit](https://github.com/lihaoyun6/Topit) | ⭐ 1.6k | Pin any window on top of the others |
 | [Multi](https://github.com/kofigumbs/multi) | ⭐ 1.4k | Create custom, lightweight macOS apps from websites |
@@ -140,7 +140,7 @@ Tweak, monitor and maintain your Mac.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [Mole](https://github.com/tw93/Mole) · [website](https://mole.fit) | ⭐ 77k | Clean, optimize and monitor your Mac from a native app or the command line |
+| [Mole](https://github.com/tw93/Mole) · [website](https://mole.fit) | ⭐ 78k | Clean, optimize and monitor your Mac from a native app or the command line |
 | [BetterDisplay](https://github.com/waydabber/BetterDisplay) · [website](https://betterdisplay.pro) | ⭐ 35k | HiDPI scaling, XDR/HDR brightness, virtual screens |
 | [Etcher](https://github.com/balena-io/etcher) · [website](https://etcher.io/) | ⭐ 35k | Flash OS images to SD cards and USB drives |
 | [Karabiner-Elements](https://github.com/pqrs-org/Karabiner-Elements) · [website](https://karabiner-elements.pqrs.org/) | ⭐ 23k | Powerful keyboard customization |
@@ -150,11 +150,11 @@ Tweak, monitor and maintain your Mac.
 | [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) · [website](https://macmousefix.com/) | ⭐ 11k | Make your mouse better |
 | [AlDente](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) · [website](https://apphousekitchen.com/) | ⭐ 9.3k | Set a charge limit to extend your MacBook battery life |
 | [Sloth](https://github.com/sveinbjornt/Sloth) · [website](https://sveinbjorn.org/sloth) | ⭐ 9k | Display all open files and sockets |
-| [PureMac](https://github.com/momenbasel/PureMac) · [website](https://www.moamenbasel.com/PureMac/) | ⭐ 8.3k | Free Mac cleaner for caches, Xcode and Homebrew leftovers, with no telemetry |
+| [PureMac](https://github.com/momenbasel/PureMac) · [website](https://www.moamenbasel.com/PureMac/) | ⭐ 8.5k | Free Mac cleaner for caches, Xcode and Homebrew leftovers, with no telemetry |
 | [LinearMouse](https://github.com/linearmouse/linearmouse) · [website](https://linearmouse.app/) | ⭐ 7.3k | Customize mouse and trackpad settings |
 | [Ice Cubes](https://github.com/Dimillian/IceCubesApp) · [website](https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884) | ⭐ 7.1k | A SwiftUI Mastodon client |
 | [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) · [website](https://keepingyouawake.app) | ⭐ 7.1k | Prevent your Mac from sleeping |
-| [OpenDisplay](https://github.com/peetzweg/opendisplay) · [website](https://opendisplay.app) | ⭐ 6.8k | Use an iPhone, iPad or spare Mac as a second display |
+| [OpenDisplay](https://github.com/peetzweg/opendisplay) · [website](https://opendisplay.app) | ⭐ 6.9k | Use an iPhone, iPad or spare Mac as a second display |
 | [Lunar](https://github.com/alin23/Lunar) · [website](https://lunar.fyi) | ⭐ 5.7k | Adaptive brightness, contrast and volume for external monitors |
 | [Übersicht](https://github.com/felixhageloh/uebersicht) | ⭐ 5k | Desktop widgets written in HTML and JavaScript |
 | [Latest](https://github.com/mangerlahn/Latest) · [website](https://max.codes/latest) | ⭐ 4.9k | Check for app updates |
@@ -165,8 +165,8 @@ Tweak, monitor and maintain your Mac.
 | [Platypus](https://github.com/sveinbjornt/Platypus) · [website](https://sveinbjorn.org/platypus) | ⭐ 3.5k | Create Mac apps from scripts |
 | [AirBattery](https://github.com/lihaoyun6/AirBattery) · [website](https://lihaoyun6.github.io/airbattery/) | ⭐ 3k | Show battery status for all your devices |
 | [Bluesnooze](https://github.com/odlp/bluesnooze) | ⭐ 2.7k | Turn Bluetooth off when your Mac sleeps |
-| [Crisp](https://github.com/didriksg/Crisp) · [website](https://crispmac.app/) | ⭐ 2.6k | Display controls macOS hides, like HiDPI scaling, in the menu bar |
-| [SquirrelDisk](https://github.com/adileo/squirreldisk) · [website](https://www.squirreldisk.com) | ⭐ 2.5k | Disk usage analyzer that shows what fills your drive |
+| [Crisp](https://github.com/didriksg/Crisp) · [website](https://crispmac.app/) | ⭐ 2.7k | Display controls macOS hides, like HiDPI scaling, in the menu bar |
+| [SquirrelDisk](https://github.com/adileo/squirreldisk) · [website](https://www.squirreldisk.com) | ⭐ 2.6k | Disk usage analyzer that shows what fills your drive |
 | [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) | ⭐ 2.3k | Boost productivity with keyboard shortcuts |
 | [Equinox](https://github.com/rlxone/Equinox) · [website](https://equinoxmac.com) | ⭐ 2.2k | Create dynamic wallpapers |
 | [SensibleSideButtons](https://github.com/archagon/sensible-side-buttons) · [website](http://sensible-side-buttons.archagon.net) | ⭐ 2.1k | Use mouse side buttons for back and forward everywhere |
@@ -218,7 +218,7 @@ Note-taking, writing and Markdown.
 | [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) · [website](http://tiny.cc/markedit) | ⭐ 6.1k | MarkEdit is a free and open-source Markdown editor for macOS. It's just like TextEdit on Mac but dedicated to Markdown |
 | [QOwnNotes](https://github.com/pbek/QOwnNotes) · [website](https://www.qownnotes.org/) | ⭐ 6k | Plain-text notes with Nextcloud integration |
 | [Heynote](https://github.com/heyman/heynote) · [website](https://heynote.com) | ⭐ 5.4k | Dedicated scratchpad for developers |
-| [Saber](https://github.com/saber-notes/saber) · [website](https://saber.adil.hanney.org) | ⭐ 5.1k | Handwriting notes app for pens and tablets |
+| [Saber](https://github.com/saber-notes/saber) · [website](https://saber.adil.hanney.org) | ⭐ 5.2k | Handwriting notes app for pens and tablets |
 | [Notes](https://github.com/nuttyartist/notes) · [website](https://notes-foss.com) | ⭐ 4.3k | Fast native note-taking app |
 | [Pine](https://github.com/lukakerr/Pine) · [website](https://lukakerr.github.io/Pine) | ⭐ 3.5k | A modern, native macOS markdown editor |
 | [novelWriter](https://github.com/saga-soft/novelWriter) · [website](https://novelwriter.io) | ⭐ 3.3k | Plain text editor for writing novels |
@@ -234,10 +234,10 @@ AI assistants, chat clients and local models.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [Ollama](https://github.com/ollama/ollama) · [website](https://ollama.com) | ⭐ 189k | Run LLMs locally (Llama, Gemma, Mistral, and more) |
-| [CC Switch](https://github.com/farion1231/cc-switch) · [website](https://ccswitch.io) | ⭐ 160k | Manage providers, MCP servers and settings for Claude Code, Codex and other coding agents |
+| [Ollama](https://github.com/ollama/ollama) · [website](https://ollama.com) | ⭐ 190k | Run LLMs locally (Llama, Gemma, Mistral, and more) |
+| [CC Switch](https://github.com/farion1231/cc-switch) · [website](https://ccswitch.io) | ⭐ 161k | Manage providers, MCP servers and settings for Claude Code, Codex and other coding agents |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) · [website](https://nextchat.club) | ⭐ 89k | Light and fast AI chat assistant |
-| [LobeHub](https://github.com/lobehub/lobehub) · [website](https://lobehub.com) | ⭐ 86k | Modern AI chat framework with plugins |
+| [LobeHub](https://github.com/lobehub/lobehub) · [website](https://lobehub.com) | ⭐ 87k | Modern AI chat framework with plugins |
 | [GPT4All](https://github.com/nomic-ai/gpt4all) · [website](https://nomic.ai/gpt4all) | ⭐ 77k | Run local LLMs on CPU/GPU with M-series support |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) · [website](https://anythingllm.com) | ⭐ 69k | All-in-one AI app with document chat |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) · [website](https://cherryai.com) | ⭐ 54k | Multi-provider AI chat desktop app |
@@ -276,7 +276,7 @@ Tools for building software.
 | [Copilot for Xcode](https://github.com/github/CopilotForXcode) | ⭐ 6.4k | GitHub Copilot code completion and chat inside Xcode |
 | [Control Room](https://github.com/twostraws/ControlRoom) | ⭐ 6.1k | A macOS app to control the Xcode Simulator |
 | [Hex Fiend](https://github.com/HexFiend/HexFiend) · [website](https://hexfiend.com) | ⭐ 5.9k | Fast hex editor |
-| [Finicky](https://github.com/johnste/finicky) | ⭐ 5.3k | Customize which browser to open links |
+| [Finicky](https://github.com/johnste/finicky) | ⭐ 5.4k | Customize which browser to open links |
 | [PortKiller](https://github.com/productdevbook/port-killer) | ⭐ 5.2k | See which ports are in use and kill the processes behind them |
 | [Cork](https://github.com/buresdv/Cork) · [website](https://corkmac.app) | ⭐ 4.7k | Fast GUI for Homebrew |
 | [InjectionIII](https://github.com/johnno1962/InjectionIII) | ⭐ 4.7k | Hot reload Swift code in a running app |
@@ -285,7 +285,7 @@ Tools for building software.
 | [MiniSim](https://github.com/okwasniewski/MiniSim) · [website](https://www.minisim.app/) | ⭐ 3.2k | MacOS menu bar app for launching iOS  and Android 🤖 emulators |
 | [LocationSimulator](https://github.com/Schlaubischlump/LocationSimulator) · [website](https://locationsimulator.net) | ⭐ 3.2k | Simulate the location of an iPhone or iOS Simulator |
 | [Asset Catalog Tinkerer](https://github.com/insidegui/AssetCatalogTinkerer) | ⭐ 2.9k | Browse and extract images from .car asset catalogs |
-| [DevHub](https://github.com/jaywcjlove/DevHub) · [website](https://wangchujiang.com/DevHub) | ⭐ 2.1k | Offline toolbox of everyday developer utilities |
+| [DevHub](https://github.com/jaywcjlove/DevHub) · [website](https://wangchujiang.com/DevHub) | ⭐ 2k | Offline toolbox of everyday developer utilities |
 | [MacSymbolicator](https://github.com/inket/MacSymbolicator) | ⭐ 1.7k | Symbolicating macOS/iOS crash reports, easily |
 | [CaskHub](https://github.com/alielsokary/CaskHub) · [website](https://caskhub.app) | ⭐ 1.5k | Native GUI for Homebrew casks |
 | [Localization Editor](https://github.com/igorkulman/iOSLocalizationEditor) | ⭐ 1.5k | Edit iOS and macOS app translations side by side |
@@ -305,10 +305,10 @@ Text and code editors.
 | [Helix](https://github.com/helix-editor/helix) · [website](https://helix-editor.com) | ⭐ 47k | Post-modern modal text editor in Rust |
 | [Vim](https://github.com/vim/vim) · [website](https://www.vim.org) | ⭐ 41k | The ubiquitous text editor |
 | [Lapce](https://github.com/lapce/lapce) · [website](https://lap.dev/lapce/) | ⭐ 39k | Lightning-fast code editor written in Rust |
-| [VSCodium](https://github.com/VSCodium/vscodium) · [website](https://vscodium.com) | ⭐ 34k | VS Code builds without Microsoft branding or telemetry |
+| [VSCodium](https://github.com/VSCodium/vscodium) · [website](https://vscodium.com) | ⭐ 35k | VS Code builds without Microsoft branding or telemetry |
 | [CodeEdit](https://github.com/CodeEditApp/CodeEdit) · [website](https://codeedit.app/) | ⭐ 23k | Native macOS code editor built in Swift |
 | [TextMate](https://github.com/textmate/textmate) · [website](https://macromates.com/) | ⭐ 15k | Graphical text editor for macOS |
-| [CotEditor](https://github.com/coteditor/CotEditor) · [website](https://coteditor.com/) | ⭐ 8.7k | Lightweight plain-text editor for macOS |
+| [CotEditor](https://github.com/coteditor/CotEditor) · [website](https://coteditor.com/) | ⭐ 8.8k | Lightweight plain-text editor for macOS |
 | [MacVim](https://github.com/macvim-dev/macvim) · [website](https://macvim.org) | ⭐ 7.9k | Vim with macOS GUI integration |
 | [VimR](https://github.com/qvacua/vimr) · [website](https://twitter.com/VimRefined) | ⭐ 7k | Neovim GUI for macOS |
 | [Geany](https://github.com/geany/geany) · [website](https://www.geany.org) | ⭐ 3.8k | Fast, lightweight IDE |
@@ -322,7 +322,7 @@ Terminal emulators.
 | App | Stars | Description |
 |-----|------:|-------------|
 | [Tabby](https://github.com/Eugeny/tabby) · [website](https://tabby.sh/) | ⭐ 76k | Modern terminal with serial port support |
-| [Alacritty](https://github.com/alacritty/alacritty) · [website](https://alacritty.org) | ⭐ 67k | GPU-accelerated terminal emulator |
+| [Alacritty](https://github.com/alacritty/alacritty) · [website](https://alacritty.org) | ⭐ 66k | GPU-accelerated terminal emulator |
 | [Warp](https://github.com/warpdotdev/warp) · [website](https://warp.dev) | ⭐ 66k | Modern terminal with blocks, AI commands and agents |
 | [Ghostty](https://github.com/ghostty-org/ghostty) · [website](https://ghostty.org) | ⭐ 65k | Fast native terminal with modern features |
 | [Kitty](https://github.com/kovidgoyal/kitty) · [website](https://sw.kovidgoyal.net/kitty/) | ⭐ 36k | Fast GPU-based terminal with advanced features |
@@ -367,7 +367,7 @@ Database clients and GUIs.
 | [Tad](https://github.com/antonycourtney/tad) · [website](http://tadviewer.com) | ⭐ 3.5k | View and analyze CSV, Parquet and other tabular data |
 | [Antares](https://github.com/antares-sql/antares) · [website](https://antares-sql.app) | ⭐ 2.7k | Modern SQL client focused on UX |
 | [Gridex](https://github.com/gridex/gridex) · [website](https://gridex.app) | ⭐ 2k | Native database IDE for PostgreSQL, MySQL, SQLite and more |
-| [Postbird](https://github.com/Paxa/postbird) | ⭐ 1.6k | PostgreSQL GUI client |
+| [Postbird](https://github.com/Paxa/postbird) | ⭐ 1.7k | PostgreSQL GUI client |
 | [Bdash](https://github.com/bdash-app/bdash) · [website](https://bdash-app.github.io/) | ⭐ 1.5k | SQL client for lightweight data analysis |
 
 ## API Development
@@ -395,8 +395,8 @@ Virtual machines and containers.
 | [UTM](https://github.com/utmapp/UTM) · [website](https://getutm.app) | ⭐ 37k | Virtual machines for iOS and macOS |
 | [Multipass](https://github.com/canonical/multipass) · [website](https://canonical.com/multipass) | ⭐ 9.5k | Lightweight Ubuntu VMs |
 | [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) | ⭐ 9.1k | Run macOS virtual machines on Apple silicon |
-| [Podman Desktop](https://github.com/podman-desktop/podman-desktop) · [website](https://podman-desktop.io) | ⭐ 8.2k | GUI for managing containers |
-| [Tart](https://github.com/openai/tart) · [website](https://tart.run) | ⭐ 8.2k | macOS and Linux VMs on Apple Silicon |
+| [Tart](https://github.com/openai/tart) · [website](https://tart.run) | ⭐ 8.3k | macOS and Linux VMs on Apple Silicon |
+| [Podman Desktop](https://github.com/podman-desktop/podman-desktop) · [website](https://podman-desktop.io) | ⭐ 8.3k | GUI for managing containers |
 | [Rancher Desktop](https://github.com/rancher-sandbox/rancher-desktop) · [website](https://rancherdesktop.io) | ⭐ 7.4k | Containers and Kubernetes on the desktop |
 
 ## Design & Graphics
@@ -407,18 +407,18 @@ Design, drawing, 3D and color tools.
 |-----|------:|-------------|
 | [Excalidraw](https://github.com/excalidraw/excalidraw) · [website](https://excalidraw.com) | ⭐ 137k | Virtual whiteboard for hand-drawn diagrams |
 | [draw.io](https://github.com/jgraph/drawio-desktop) · [website](https://www.diagrams.net) | ⭐ 64k | Diagram and flowchart maker |
-| [FreeCAD](https://github.com/FreeCAD/FreeCAD) · [website](https://www.freecad.org) | ⭐ 36k | Parametric 3D modeler for product design and engineering |
-| [Blender](https://github.com/blender/blender) · [website](https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror) | ⭐ 23k | 3D creation suite |
+| [FreeCAD](https://github.com/FreeCAD/FreeCAD) · [website](https://www.freecad.org) | ⭐ 37k | Parametric 3D modeler for product design and engineering |
+| [Blender](https://github.com/blender/blender) · [website](https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror) | ⭐ 24k | 3D creation suite |
 | [Darktable](https://github.com/darktable-org/darktable) · [website](https://www.darktable.org) | ⭐ 14k | Photography workflow and RAW editor |
 | [Krita](https://github.com/KDE/krita) · [website](https://invent.kde.org/graphics/krita) | ⭐ 11k | Professional digital painting app |
 | [Pencil](https://github.com/evolus/pencil) · [website](http://pencil.evolus.vn) | ⭐ 9.9k | Diagramming and GUI prototyping tool |
-| [FontForge](https://github.com/fontforge/fontforge) · [website](http://fontforge.github.io/) | ⭐ 8.1k | Font editor for creating typefaces |
+| [FontForge](https://github.com/fontforge/fontforge) · [website](http://fontforge.github.io/) | ⭐ 8.2k | Font editor for creating typefaces |
 | [LibreCAD](https://github.com/LibreCAD/LibreCAD) · [website](http://librecad.org/) | ⭐ 6.7k | 2D CAD that reads and writes DXF and DWG |
 | [RawTherapee](https://github.com/RawTherapee/RawTherapee) · [website](https://rawtherapee.com) | ⭐ 4.3k | Cross-platform RAW image processor |
 | [Pika](https://github.com/superhighfives/pika) · [website](https://superhighfives.com/pika) | ⭐ 2.6k | Native color picker for macOS |
 | [Synfig](https://github.com/synfig/synfig) · [website](https://synfig.org) | ⭐ 2.5k | 2D vector animation software |
 | [ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) · [website](https://excalidrawz.chocoford.com) | ⭐ 2k | Native Excalidraw app for hand-drawn diagrams |
-| [Pencil](https://github.com/pencil2d/pencil) · [website](http://pencil2d.org) | ⭐ 1.9k | 2D animation software |
+| [Pencil](https://github.com/pencil2d/pencil) · [website](http://pencil2d.org) | ⭐ 2k | 2D animation software |
 | [Colorpicker](https://github.com/Toinane/colorpicker) · [website](https://colorpicker.fr) | ⭐ 1.9k | Color picker with palettes, contrast checks and shades |
 | [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) · [website](https://sindresorhus.com/system-color-picker) | ⭐ 1.4k | The macOS color picker as an app with lots of extra features |
 | [Tropy](https://github.com/tropy/tropy) · [website](https://tropy.org) | ⭐ 1.2k | Research photo management |
@@ -434,8 +434,8 @@ Image viewers, editors and converters.
 | [ImageGlass](https://github.com/d2phap/ImageGlass) · [website](https://imageglass.org) | ⭐ 15k | Fast image viewer for 90+ formats including WebP, AVIF and HEIC |
 | [DiffusionBee](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui) · [website](https://diffusionbee.com/) | ⭐ 14k | Stable Diffusion on your Mac |
 | [ImageOptim](https://github.com/ImageOptim/ImageOptim) · [website](https://imageoptim.com/mac) | ⭐ 10k | Image compression without losing quality |
-| [GIMP](https://github.com/GNOME/gimp) · [website](https://gitlab.gnome.org/GNOME/gimp) | ⭐ 6.6k | Full-featured image editor for photo retouching and design |
-| [Lap](https://github.com/julyx10/lap) · [website](https://julyx10.github.io/lap/) | ⭐ 4.7k | Offline-first photo manager for large local libraries |
+| [GIMP](https://github.com/GNOME/gimp) · [website](https://gitlab.gnome.org/GNOME/gimp) | ⭐ 6.7k | Full-featured image editor for photo retouching and design |
+| [Lap](https://github.com/julyx10/lap) · [website](https://julyx10.github.io/lap/) | ⭐ 4.8k | Offline-first photo manager for large local libraries |
 | [Imagine](https://github.com/meowtec/imgo) · [website](https://imgo.app/) | ⭐ 4.5k | Image optimizer for PNG, JPEG and WebP |
 | [TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) | ⭐ 4k | Compress images with TinyPNG from your Mac |
 | [qView](https://github.com/jurplel/qView) · [website](https://interversehq.com/qview/) | ⭐ 3.8k | Minimal, practical image viewer |
@@ -454,14 +454,14 @@ Screenshots and screen recording.
 | [Screenpipe](https://github.com/screenpipe/screenpipe) · [website](https://screenpipe.com) | ⭐ 23k | AI-powered screen and audio capture |
 | [Kap](https://github.com/wulkano/Kap) · [website](https://getkap.co) | ⭐ 19k | Screen recorder built with web tech |
 | [KeyCastr](https://github.com/keycastr/keycastr) | ⭐ 15k | Keystroke visualizer for screencasts |
-| [OpenScreen](https://github.com/getopenscreen/openscreen) · [website](https://getopenscreen.com/) | ⭐ 9k | Record your screen and make demo videos without watermarks |
-| [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) · [website](https://lihaoyun6.github.io/quickrecorder/) | ⭐ 8.8k | Lightweight macOS screen recorder |
+| [OpenScreen](https://github.com/getopenscreen/openscreen) · [website](https://getopenscreen.com/) | ⭐ 9.5k | Record your screen and make demo videos without watermarks |
+| [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) · [website](https://lihaoyun6.github.io/quickrecorder/) | ⭐ 8.9k | Lightweight macOS screen recorder |
 | [Brooklyn](https://github.com/pedrommcarrasco/Brooklyn) | ⭐ 5.6k | Screensaver inspired by Apple |
-| [macshot](https://github.com/sw33tLie/macshot) · [website](https://macshot.io) | ⭐ 4.5k | Screenshots and recordings with annotation and PII redaction |
+| [macshot](https://github.com/sw33tLie/macshot) · [website](https://macshot.io) | ⭐ 4.6k | Screenshots and recordings with annotation and PII redaction |
 | [Snapzy](https://github.com/duongductrong/Snapzy) · [website](https://snapzy.app) | ⭐ 3.7k | Native screenshot and screen recording app, a CleanShot X alternative |
 | [Screendrop](https://github.com/fayazara/Screendrop) | ⭐ 2.6k | Screenshots and screen recording, a Loom alternative |
 | [Better Shot](https://github.com/KartikLabhshetwar/better-shot) · [website](https://www.bettershot.site) | ⭐ 2.5k | Screenshots, screen recording and a video editor in one native app |
-| [BetterCapture](https://github.com/jsattler/BetterCapture) · [website](https://bettercapture.app/) | ⭐ 1.7k | Native screen recorder with a clean interface |
+| [BetterCapture](https://github.com/jsattler/BetterCapture) · [website](https://bettercapture.app/) | ⭐ 1.8k | Native screen recorder with a clean interface |
 | [Capso](https://github.com/lzhgus/Capso) · [website](https://www.awesomemacapp.com/app/capso) | ⭐ 1.6k | Screenshots and screen recording, a native alternative to CleanShot X |
 
 ## Video
@@ -470,8 +470,8 @@ Video players, editors and converters.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [IINA](https://github.com/iina/iina) · [website](https://iina.io/) | ⭐ 47k | Modern video player with minimalist design for macOS |
-| [mpv](https://github.com/mpv-player/mpv) · [website](https://mpv.io) | ⭐ 38k | Powerful command-line media player |
+| [IINA](https://github.com/iina/iina) · [website](https://iina.io/) | ⭐ 48k | Modern video player with minimalist design for macOS |
+| [mpv](https://github.com/mpv-player/mpv) · [website](https://mpv.io) | ⭐ 39k | Powerful command-line media player |
 | [Pear Desktop](https://github.com/pear-devs/pear-desktop) | ⭐ 34k | YouTube Music desktop app with plugins |
 | [HandBrake](https://github.com/HandBrake/HandBrake) · [website](https://handbrake.fr/) | ⭐ 25k | Open-source video transcoder available for Linux, Mac, and Windows |
 | [FreeTube](https://github.com/FreeTubeApp/FreeTube) · [website](https://freetubeapp.io/) | ⭐ 23k | Privacy-focused YouTube desktop client |
@@ -502,8 +502,8 @@ Music players, audio editors and routing.
 | [Soundflower](https://github.com/mattingalls/Soundflower) · [website](https://github.com/mattingalls/Soundflower) | ⭐ 9k | Audio routing between apps |
 | [Gifski](https://github.com/sindresorhus/Gifski) · [website](https://sindresorhus.com/gifski) | ⭐ 8.6k | Convert videos to high-quality GIFs |
 | [Mixxx](https://github.com/mixxxdj/mixxx) · [website](http://mixxx.org) | ⭐ 7.5k | DJ mixing software with controller support |
-| [eqMac](https://github.com/bitgapp/eqMac) · [website](https://eqmac.app) | ⭐ 6.8k | System-wide audio equalizer and volume mixer |
-| [YouTube Music Desktop](https://github.com/ytmdesktop/ytmdesktop) · [website](https://ytmdesktop.github.io/) | ⭐ 6.8k | Desktop app for YouTube Music |
+| [YouTube Music Desktop](https://github.com/ytmdesktop/ytmdesktop) · [website](https://ytmdesktop.github.io/) | ⭐ 6.9k | Desktop app for YouTube Music |
+| [eqMac](https://github.com/bitgapp/eqMac) · [website](https://eqmac.app) | ⭐ 6.9k | System-wide audio equalizer and volume mixer |
 | [noTunes](https://github.com/tombonez/noTunes) | ⭐ 6.2k | Stop iTunes or Apple Music from launching on their own |
 | [Ardour](https://github.com/Ardour/ardour) · [website](http://ardour.org) | ⭐ 5.5k | Professional digital audio workstation |
 | [MusicBrainz Picard](https://github.com/metabrainz/picard) · [website](https://picard.musicbrainz.org) | ⭐ 5.4k | Music tagger powered by MusicBrainz |
@@ -527,9 +527,9 @@ Web browsers.
 | App | Stars | Description |
 |-----|------:|-------------|
 | [Zen Browser](https://github.com/zen-browser/desktop) · [website](https://zen-browser.app) | ⭐ 46k | Firefox-based browser focused on privacy |
-| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | ⭐ 28k | Chromium without Google integration, for more privacy and control |
+| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | ⭐ 29k | Chromium without Google integration, for more privacy and control |
 | [Brave](https://github.com/brave/brave-browser) · [website](https://www.brave.com/) | ⭐ 24k | Privacy-focused browser with ad blocking |
-| [Helium](https://github.com/imputnet/helium) · [website](https://helium.computer) | ⭐ 23k | Private, fast Chromium-based browser with ad blocking built in |
+| [Helium](https://github.com/imputnet/helium) · [website](https://helium.computer) | ⭐ 24k | Private, fast Chromium-based browser with ad blocking built in |
 | [qutebrowser](https://github.com/qutebrowser/qutebrowser) · [website](https://www.qutebrowser.org/) | ⭐ 12k | Keyboard-driven browser with Vim bindings |
 | [Min](https://github.com/minbrowser/min) · [website](https://minbrowser.org/) | ⭐ 9.3k | Fast minimal browser |
 | [Ora](https://github.com/the-ora/browser) · [website](https://orabrowser.com/) | ⭐ 2.2k | Calm, minimal web browser |
@@ -548,9 +548,9 @@ Chat, email and social.
 | [Mailspring](https://github.com/Foundry376/Mailspring) · [website](https://getmailspring.com/) | ⭐ 18k | Beautiful extensible email client |
 | [Signal](https://github.com/signalapp/Signal-Desktop) · [website](https://signal.org/download) | ⭐ 17k | Private messaging app |
 | [Element](https://github.com/element-hq/element-web) · [website](https://element.io) | ⭐ 14k | Matrix protocol client |
-| [Tuta Mail](https://github.com/tutao/tutanota) · [website](https://tuta.com) | ⭐ 8.2k | Encrypted email service |
+| [Tuta Mail](https://github.com/tutao/tutanota) · [website](https://tuta.com) | ⭐ 8.3k | Encrypted email service |
 | [Caprine](https://github.com/sindresorhus/caprine) | ⭐ 7.4k | Elegant Facebook Messenger client |
-| [Ferdium](https://github.com/ferdium/ferdium-app) · [website](https://ferdium.org) | ⭐ 4.8k | All your messaging services in one place |
+| [Ferdium](https://github.com/ferdium/ferdium-app) · [website](https://ferdium.org) | ⭐ 4.9k | All your messaging services in one place |
 | [Franz](https://github.com/meetfranz/franz) · [website](http://meetfranz.com) | ⭐ 4.7k | WhatsApp, Slack, Messenger and more in one app |
 | [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) · [website](https://swiftcord.app) | ⭐ 2.8k | Native Discord client written in Swift |
 | [Textual](https://github.com/blendbyte/Textual) · [website](https://www.textualapp.com) | ⭐ 1.9k | Native IRC client |
@@ -581,14 +581,14 @@ File managers, transfer, downloads and Quick Look.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [LocalSend](https://github.com/localsend/localsend) · [website](https://localsend.org) | ⭐ 103k | Share files to nearby devices |
-| [Motrix](https://github.com/agalwood/Motrix) · [website](https://motrix.app) | ⭐ 59k | Full-featured download manager |
-| [qBittorrent](https://github.com/qbittorrent/qBittorrent) · [website](https://www.qbittorrent.org) | ⭐ 42k | Feature-rich BitTorrent client |
+| [LocalSend](https://github.com/localsend/localsend) · [website](https://localsend.org) | ⭐ 104k | Share files to nearby devices |
+| [Motrix](https://github.com/agalwood/Motrix) · [website](https://motrix.app) | ⭐ 60k | Full-featured download manager |
+| [qBittorrent](https://github.com/qbittorrent/qBittorrent) · [website](https://www.qbittorrent.org) | ⭐ 43k | Feature-rich BitTorrent client |
 | [Quick Look Plugins](https://github.com/sindresorhus/quick-look-plugins) | ⭐ 19k | Collection of useful QuickLook plugins |
 | [Transmission](https://github.com/transmission/transmission) · [website](https://transmissionbt.com/) | ⭐ 16k | Fast and lightweight BitTorrent client |
 | [PearCleaner](https://github.com/alienator88/Pearcleaner) · [website](https://itsalin.com/appInfo/?id=pearcleaner) | ⭐ 15k | Completely uninstall apps |
 | [WebTorrent Desktop](https://github.com/webtorrent/webtorrent-desktop) · [website](https://webtorrent.io/desktop) | ⭐ 10k | Streaming torrent app |
-| [Xtreme Download Manager](https://github.com/subhra74/xdm) · [website](https://xtremedownloadmanager.com/) | ⭐ 9.1k | Download accelerator and video downloader |
+| [Xtreme Download Manager](https://github.com/subhra74/xdm) · [website](https://xtremedownloadmanager.com/) | ⭐ 9.2k | Download accelerator and video downloader |
 | [PeaZip](https://github.com/peazip/PeaZip) · [website](https://peazip.github.io) | ⭐ 8.3k | Archive manager for zip, rar, 7z and more |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) · [website](https://dupeguru.voltaicideas.net) | ⭐ 8k | Find duplicate files |
 | [Keka](https://github.com/aonez/Keka) · [website](https://www.keka.io/) | ⭐ 7.8k | The macOS file archiver |
@@ -602,8 +602,8 @@ File managers, transfer, downloads and Quick Look.
 | [Syncthing for macOS](https://github.com/syncthing/syncthing-macos) · [website](https://syncthing.net) | ⭐ 4.1k | Native macOS bundle for Syncthing file sync |
 | [QLMarkdown](https://github.com/sbarex/QLMarkdown) | ⭐ 3.8k | QuickLook for Markdown files |
 | [QuickLookVideo](https://github.com/Marginal/QuickLookVideo) | ⭐ 3.7k | Quick Look previews and thumbnails for more video formats |
-| [ExifCleaner](https://github.com/szTheory/exifcleaner) · [website](https://exifcleaner.com) | ⭐ 2.9k | Remove metadata from images |
-| [Rclone UI](https://github.com/rclone/rclone-ui) · [website](https://rcloneui.com) | ⭐ 2.5k | GUI for rclone and S3 |
+| [ExifCleaner](https://github.com/szTheory/exifcleaner) · [website](https://exifcleaner.com) | ⭐ 3k | Remove metadata from images |
+| [Rclone UI](https://github.com/rclone/rclone-ui) · [website](https://rcloneui.com) | ⭐ 2.6k | GUI for rclone and S3 |
 | [cdto](https://github.com/jbtule/cdto) | ⭐ 2.4k | Finder toolbar button that opens the current folder in Terminal |
 | [Deluge](https://github.com/deluge-torrent/deluge) · [website](https://www.deluge-torrent.org) | ⭐ 1.8k | Lightweight BitTorrent client |
 | [MacPacker](https://github.com/sarensw/MacPacker) · [website](https://macpacker.app) | ⭐ 1.7k | Archive manager that previews nested archives without extracting them |
@@ -621,19 +621,19 @@ Passwords, firewalls, VPNs and privacy.
 |-----|------:|-------------|
 | [Hiddify](https://github.com/hiddify/hiddify-app) · [website](https://hiddify.com) | ⭐ 35k | Multi-platform proxy client |
 | [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | ⭐ 33k | Shadowsocks proxy client |
-| [KeePassXC](https://github.com/keepassxreboot/keepassxc) · [website](https://keepassxc.org/) | ⭐ 30k | Cross-platform password manager |
+| [KeePassXC](https://github.com/keepassxreboot/keepassxc) · [website](https://keepassxc.org/) | ⭐ 31k | Cross-platform password manager |
 | [Lantern](https://github.com/getlantern/lantern) | ⭐ 17k | Free internet access tool |
 | [Cryptomator](https://github.com/cryptomator/cryptomator) · [website](https://cryptomator.org) | ⭐ 17k | Client-side encryption for your cloud storage files |
 | [Bitwarden](https://github.com/bitwarden/clients) · [website](https://bitwarden.com/) | ⭐ 14k | Open source password manager |
 | [LuLu](https://github.com/objective-see/LuLu) · [website](https://objective-see.org/products/lulu.html) | ⭐ 14k | macOS firewall to block unknown connections |
 | [KeeWeb](https://github.com/keeweb/keeweb) · [website](https://keeweb.info) | ⭐ 13k | KeePass-compatible password manager |
 | [VeraCrypt](https://github.com/veracrypt/VeraCrypt) · [website](https://veracrypt.jp) | ⭐ 12k | Disk and container encryption based on TrueCrypt |
-| [Mullvad VPN](https://github.com/mullvad/mullvadvpn-app) · [website](https://mullvad.net/) | ⭐ 7.8k | Privacy-focused VPN app |
+| [Mullvad VPN](https://github.com/mullvad/mullvadvpn-app) · [website](https://mullvad.net/) | ⭐ 7.9k | Privacy-focused VPN app |
 | [OnionShare](https://github.com/onionshare/onionshare) · [website](https://onionshare.org/) | ⭐ 7.3k | Share files, host websites and chat anonymously over Tor |
 | [MacPass](https://github.com/MacPass/MacPass) · [website](http://macpass.app/) | ⭐ 6.9k | Native macOS KeePass client |
 | [BLEUnlock](https://github.com/ts1/BLEUnlock) | ⭐ 4.6k | Lock and unlock your Mac with your iPhone, Apple Watch or any Bluetooth LE device |
 | [Hush](https://github.com/oblador/hush) · [website](https://oblador.github.io/hush/) | ⭐ 3.7k | Safari content blocker that hides cookie and tracking nags |
-| [wBlock](https://github.com/0xCUB3/wBlock) · [website](https://skula.me/project/wblock/) | ⭐ 3.3k | Safari ad blocker with custom filter lists, userscripts and userstyles |
+| [wBlock](https://github.com/0xCUB3/wBlock) · [website](https://skula.me/project/wblock/) | ⭐ 3.4k | Safari ad blocker with custom filter lists, userscripts and userstyles |
 | [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) | ⭐ 3.3k | OpenVPN client for macOS |
 | [Padloc](https://github.com/padloc/padloc) · [website](https://padloc.app) | ⭐ 2.9k | Password manager for individuals and teams |
 | [AuthPass](https://github.com/authpass/authpass) · [website](https://authpass.app/) | ⭐ 2.8k | Password manager compatible with KeePass databases |
@@ -662,8 +662,8 @@ Speech to text and voice control.
 | App | Stars | Description |
 |-----|------:|-------------|
 | [Buzz](https://github.com/chidiwilliams/buzz) · [website](https://chidiwilliams.github.io/buzz) | ⭐ 23k | Transcribe audio locally with Whisper |
-| [FluidVoice](https://github.com/altic-dev/FluidVoice) · [website](https://altic.dev/fluid) | ⭐ 13k | Dictation with on-device speech to text and AI cleanup |
-| [VoiceInk](https://github.com/Beingpax/VoiceInk) · [website](https://tryvoiceink.com) | ⭐ 7.3k | AI-powered voice transcription |
+| [FluidVoice](https://github.com/altic-dev/FluidVoice) · [website](https://altic.dev/fluid) | ⭐ 14k | Dictation with on-device speech to text and AI cleanup |
+| [VoiceInk](https://github.com/Beingpax/VoiceInk) · [website](https://tryvoiceink.com) | ⭐ 7.4k | AI-powered voice transcription |
 | [FreeFlow](https://github.com/zachlatta/freeflow) · [website](https://freeflow.zachlatta.com) | ⭐ 3.2k | Fast voice dictation, a Wispr Flow alternative |
 | [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) | ⭐ 2k | Private, on-device speech to text |
 | [Amical](https://github.com/amicalhq/amical) · [website](https://amical.ai) | ⭐ 1.7k | Local voice typing with Whisper |
@@ -674,7 +674,7 @@ Remote access and screen sharing.
 
 | App | Stars | Description |
 |-----|------:|-------------|
-| [RustDesk](https://github.com/rustdesk/rustdesk) · [website](https://rustdesk.com) | ⭐ 134k | Open source remote desktop |
+| [RustDesk](https://github.com/rustdesk/rustdesk) · [website](https://rustdesk.com) | ⭐ 135k | Open source remote desktop |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) · [website](http://app.lizardbyte.dev/Sunshine/) | ⭐ 45k | Self-hosted game streaming |
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | ⭐ 20k | GameStream client |
 | [Escrcpy](https://github.com/viarotel-org/escrcpy) · [website](https://viarotel.eu.org/) | ⭐ 13k | Display and control Android devices |
@@ -692,10 +692,10 @@ Games and emulators.
 | [PPSSPP](https://github.com/hrydgard/ppsspp) · [website](https://www.ppsspp.org) | ⭐ 15k | PSP emulator |
 | [PlayCover](https://github.com/PlayCover/PlayCover) · [website](https://playcover.io) | ⭐ 12k | Run iOS apps and games on Apple Silicon |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · [website](https://www.wesnoth.org/) | ⭐ 7k | Turn-based strategy game with a high fantasy theme |
-| [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) | ⭐ 4.2k | Wrap Windows apps and games with Wine to run them on a Mac |
+| [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) | ⭐ 4.3k | Wrap Windows apps and games with Wine to run them on a Mac |
 | [Sabaki](https://github.com/SabakiHQ/Sabaki) · [website](https://sabaki.yichuanshen.de/) | ⭐ 2.8k | Go board and SGF editor |
 | [Mythic](https://github.com/MythicApp/Mythic) · [website](https://getmythic.app) | ⭐ 1.5k | Game launcher that plays Windows games through Game Porting Toolkit |
-| [Whisky](https://github.com/frankea/Whisky) · [website](https://frankea.github.io/Whisky/) | ⭐ 1.2k | Community fork of Whisky, a Wine wrapper to run Windows apps and games |
+| [Whisky](https://github.com/frankea/Whisky) · [website](https://frankea.github.io/Whisky/) | ⭐ 1.3k | Community fork of Whisky, a Wine wrapper to run Windows apps and games |
 
 ## See also
 
