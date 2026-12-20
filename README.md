@@ -78,6 +78,7 @@ Get more done: launchers, timers, focus and everyday helpers.
 | [TRex](https://github.com/amebalabs/TRex) · [website](https://trex.ameba.co) | ⭐ 2k | Copy any text on your screen with OCR |
 | [Thor](https://github.com/gbammc/Thor) | ⭐ 1.3k | Switch to any app with a global shortcut |
 | [Forel](https://github.com/lab421/forel) · [website](https://forel-app.github.io) | ⭐ 1.1k | Rule-based file automation, a Hazel alternative |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 ## Menu Bar
 
