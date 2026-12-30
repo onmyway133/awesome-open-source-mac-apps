@@ -254,6 +254,7 @@ AI assistants, chat clients and local models.
 | [Witsy](https://github.com/Kochava-Studios/witsy) | ⭐ 2.1k | Desktop AI assistant that works with many LLM providers |
 | [Ollamac](https://github.com/kevinhermawan/Ollamac) | ⭐ 1.9k | Native Ollama client for Mac |
 | [LlamaChat](https://github.com/alexrozanski/LlamaChat) · [website](https://llamachat.app) | ⭐ 1.5k | Chat with LLaMA models in a native app |
+| [Alook](https://github.com/alookai/alook) · [website](https://alook.ai/claude-group-chat) | ⭐ 1.7k | Open-source (Apache-2.0) multiplayer AI team chat for macOS connecting teams, clients & local coding agents (Claude Code, Codex, OpenCode) |
 
 ## Developer Tools
 
